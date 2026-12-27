@@ -1,0 +1,35 @@
+{
+  "name": "claude-usage",
+  "version": "0.6.1",
+  "displayName": "AI Usage",
+  "description": "Compare and flip between Claude and Gemini (Antigravity) live plan limits, open chats, and usage breakdowns.",
+  "author": "me",
+  "iconPath": "assets/icon.png",
+  "tags": [
+    "usage",
+    "claude",
+    "gemini",
+    "codex"
+  ],
+  "permissions": {
+    "api": [
+      "/apps/claude-usage/api",
+      "/apps/claude-usage/api/*"
+    ]
+  },
+  "backend": {
+    "entryPoint": "backend/server.py",
+    "port": "auto",
+    "healthCheck": "/health"
+  },
+  "ui": {
+    "entry": "dist/index.mjs",
+    "pages": [
+      {
+        "route": "/apps/claude-usage",
+        "label": "AI Usage",
+        "icon": "BarChart3"
+      }
+    ]
+  }
+}

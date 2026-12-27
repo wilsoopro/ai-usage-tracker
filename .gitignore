@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+installed.json
+.env
+.env.*
+ui/node_modules/
+.DS_Store
